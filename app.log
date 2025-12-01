@@ -1,0 +1,25 @@
+[2025-12-01 23:38:00,724] INFO in appv2: Application starting up...
+[2025-12-01 23:38:00,727] INFO in appv2: MongoDB connection attempt using URI.
+[2025-12-01 23:38:07,903] INFO in appv2: Successfully connected to MongoDB!
+[2025-12-01 23:38:11,337] INFO in appv2: Application starting up...
+[2025-12-01 23:38:11,338] INFO in appv2: MongoDB connection attempt using URI.
+[2025-12-01 23:38:17,117] INFO in appv2: Successfully connected to MongoDB!
+[2025-12-01 23:38:48,520] INFO in appv2: User 'Nithin' successfully logged in for tenant 0CB3E8.
+[2025-12-01 23:40:43,436] INFO in appv2: Application starting up...
+[2025-12-01 23:40:43,439] INFO in appv2: MongoDB connection attempt using URI.
+[2025-12-01 23:40:49,400] INFO in appv2: Successfully connected to MongoDB!
+[2025-12-01 23:40:50,239] INFO in appv2: User 'Nithin' successfully logged in for tenant 0CB3E8.
+[2025-12-01 23:46:09,641] INFO in appv2: User 'Nithin' successfully logged in for tenant 0CB3E8.
+[2025-12-01 23:46:10,495] INFO in appv2: User Nithin (Tenant 0CB3E8) authenticated.
+[2025-12-01 23:46:10,855] INFO in appv2: User Nithin (Tenant 0CB3E8) authenticated.
+[2025-12-01 23:46:15,789] INFO in appv2: User Nithin (Tenant 0CB3E8) authenticated.
+[2025-12-01 23:46:15,858] INFO in appv2: User Nithin (Tenant 0CB3E8) authenticated.
+[2025-12-01 23:46:29,387] INFO in appv2: User Nithin (Tenant 0CB3E8) authenticated.
+[2025-12-01 23:48:18,793] INFO in appv2: Application starting up...
+[2025-12-01 23:48:18,794] INFO in appv2: MongoDB connection attempt using URI.
+[2025-12-01 23:48:24,441] INFO in appv2: Successfully connected to MongoDB!
+[2025-12-01 23:53:10,486] INFO in appv2: Application starting up...
+[2025-12-01 23:53:10,487] INFO in appv2: MongoDB connection attempt using URI.
+[2025-12-01 23:53:18,315] INFO in appv2: Successfully connected to MongoDB!
+[2025-12-01 23:53:27,117] INFO in appv2: Application starting up...
+[2025-12-01 23:53:27,118] INFO in appv2: MongoDB connection attempt using URI.
